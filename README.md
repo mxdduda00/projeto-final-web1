@@ -14,8 +14,8 @@ Por meio de uma interface visual e intuitiva, o usuário pode visualizar a dispo
 
 O projeto foi desenvolvido utilizando exclusivamente tecnologias fundamentais do desenvolvimento web:
 
-- **HTML5:** estruturação e organização do conteúdo;
-- **CSS3:** estilização, identidade visual e responsividade da interface;
+- **HTML:** estruturação e organização do conteúdo;
+- **CSS:** estilização, identidade visual e responsividade da interface;
 - **JavaScript:** implementação da interatividade e das funcionalidades do sistema.
 
 A aplicação funciona inteiramente no navegador, sem utilização de frameworks, bibliotecas externas, banco de dados ou servidores. Por esse motivo, as reservas são apenas simuladas e não possuem armazenamento permanente.
