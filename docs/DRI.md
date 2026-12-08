@@ -90,6 +90,7 @@ Durante o planejamento inicial, foram estabelecidas as seguintes definições pa
 | -------- | ----------------------- | ---------- |
 | 03/12/2026 | Criação do README.md. | Primeira entrega prevista no cronograma do projeto. |
 | 04/12/2026 | Criação da versão inicial do DRI. | Segunda entrega prevista no cronograma do projeto. |
+| 07/12/2026 | Criação do Wireframe inicial | Terceira entrega prevista no cronograma do projeto. |
 
 ---
 
