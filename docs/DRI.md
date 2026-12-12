@@ -86,12 +86,13 @@ Durante o planejamento inicial, foram estabelecidas as seguintes definições pa
 
 ## 📅 7. Histórico de alterações
 
-| **Data** | **Alteração realizada** | **Motivo** |
-| -------- | ----------------------- | ---------- |
-| 03/12/2026 | Criação do README.md. | Primeira entrega prevista no cronograma do projeto. |
-| 04/12/2026 | Criação da versão inicial do DRI. | Segunda entrega prevista no cronograma do projeto. |
-| 07/12/2026 | Criação do Wireframe inicial | Terceira entrega prevista no cronograma do projeto. |
-| 08/12/2026 | Início do HTML e do CSS | Quarta entrega prevista no cronograma do projeto. |
+| **Data** | **Alteração realizada** |
+| -------- | ----------------------- |
+| 03/12/2026 | Criação do README.md. |
+| 04/12/2026 | Criação da versão inicial do DRI. |
+| 07/12/2026 | Criação do Wireframe inicial |
+| 08/12/2026 | Início do HTML e do CSS |
+| 12/12/2026 | Estrutura inicial do HTML e mapa de assentos |
 
 ---
 
