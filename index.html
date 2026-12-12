@@ -1,13 +1,176 @@
 <!DOCTYPE html>
-
 <html>
     <head>
-        <script src="style.css" defer></script>
+        <title>Cine IFCE</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
-
-        <h1>CineIF</h1>
-
-        <div class="tela">Tela do cinema</div>
+        <header>
+            <h1>Cine IFCE</h1>
+            <p>Seleção e reserva de lugares</p>
+        </header>
+        
+        <main>
+            <section id="sessao">
+                <h2>Informações da sessão</h2>
+                <p>Local: Auditório do IFCE — Campus Maranguape</p>
+                <p>Filme: A definir</p>
+                <p>Data: A definir | Horário: A definir</p>
+            </section>
+    
+            <section id="mapa">
+                <h2>Mapa de lugares</h2>
+                <div class="tela">Tela do cinema</div>
+                <div class="numeracao" aria-hidden="true">
+                    <span>1</span> <span>2</span> <span>3</span> <span>4</span> <span>5</span> <span>6</span> <span class="corredor"></span> <span>7</span> <span>8</span> <span>9</span> <span>10</span> <span>11</span> <span>12</span> <span>13</span>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">A</span>
+                    <button type="button" id="A1" class="assento">A1</button>
+                    <button type="button" id="A2" class="assento">A2</button>
+                    <button type="button" id="A3" class="assento ocupado" disabled>A3</button>
+                    <button type="button" id="A4" class="assento ocupado" disabled>A4</button>
+                    <button type="button" id="A5" class="assento">A5</button>
+                    <button type="button" id="A6" class="assento">A6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="A7" class="assento">A7</button>
+                    <button type="button" id="A8" class="assento">A8</button>
+                    <button type="button" id="A9" class="assento">A9</button>
+                    <button type="button" id="A10" class="assento">A10</button>
+                    <button type="button" id="A11" class="assento">A11</button>
+                    <button type="button" id="A12" class="assento">A12</button>
+                    <button type="button" id="A13" class="assento">A13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">B</span>
+                    <button type="button" id="B1" class="assento">B1</button>
+                    <button type="button" id="B2" class="assento">B2</button>
+                    <button type="button" id="B3" class="assento">B3</button>
+                    <button type="button" id="B4" class="assento">B4</button>
+                    <button type="button" id="B5" class="assento">B5</button>
+                    <button type="button" id="B6" class="assento">B6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="B7" class="assento">B7</button>
+                    <button type="button" id="B8" class="assento ocupado" disabled>B8</button>
+                    <button type="button" id="B9" class="assento">B9</button>
+                    <button type="button" id="B10" class="assento">B10</button>
+                    <button type="button" id="B11" class="assento">B11</button>
+                    <button type="button" id="B12" class="assento">B12</button>
+                    <button type="button" id="B13" class="assento">B13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">C</span>
+                    <button type="button" id="C1" class="assento ocupado" disabled>C1</button>
+                    <button type="button" id="C2" class="assento">C2</button>
+                    <button type="button" id="C3" class="assento">C3</button>
+                    <button type="button" id="C4" class="assento">C4</button>
+                    <button type="button" id="C5" class="assento">C5</button>
+                    <button type="button" id="C6" class="assento">C6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="C7" class="assento">C7</button>
+                    <button type="button" id="C8" class="assento">C8</button>
+                    <button type="button" id="C9" class="assento">C9</button>
+                    <button type="button" id="C10" class="assento ocupado" disabled>C10</button>
+                    <button type="button" id="C11" class="assento">C11</button>
+                    <button type="button" id="C12" class="assento">C12</button>
+                    <button type="button" id="C13" class="assento">C13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">D</span>
+                    <button type="button" id="D1" class="assento">D1</button>
+                    <button type="button" id="D2" class="assento">D2</button>
+                    <button type="button" id="D3" class="assento">D3</button>
+                    <button type="button" id="D4" class="assento">D4</button>
+                    <button type="button" id="D5" class="assento ocupado" disabled>D5</button>
+                    <button type="button" id="D6" class="assento">D6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="D7" class="assento">D7</button>
+                    <button type="button" id="D8" class="assento">D8</button>
+                    <button type="button" id="D9" class="assento">D9</button>
+                    <button type="button" id="D10" class="assento">D10</button>
+                    <button type="button" id="D11" class="assento">D11</button>
+                    <button type="button" id="D12" class="assento">D12</button>
+                    <button type="button" id="D13" class="assento">D13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">E</span>
+                    <button type="button" id="E1" class="assento">E1</button>
+                    <button type="button" id="E2" class="assento">E2</button>
+                    <button type="button" id="E3" class="assento">E3</button>
+                    <button type="button" id="E4" class="assento">E4</button>
+                    <button type="button" id="E5" class="assento">E5</button>
+                    <button type="button" id="E6" class="assento">E6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="E7" class="assento ocupado" disabled>E7</button>
+                    <button type="button" id="E8" class="assento ocupado" disabled>E8</button>
+                    <button type="button" id="E9" class="assento">E9</button>
+                    <button type="button" id="E10" class="assento">E10</button>
+                    <button type="button" id="E11" class="assento">E11</button>
+                    <button type="button" id="E12" class="assento">E12</button>
+                    <button type="button" id="E13" class="assento">E13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">F</span>
+                    <button type="button" id="F1" class="assento">F1</button>
+                    <button type="button" id="F2" class="assento">F2</button>
+                    <button type="button" id="F3" class="assento">F3</button>
+                    <button type="button" id="F4" class="assento">F4</button>
+                    <button type="button" id="F5" class="assento">F5</button>
+                    <button type="button" id="F6" class="assento">F6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="F7" class="assento">F7</button>
+                    <button type="button" id="F8" class="assento">F8</button>
+                    <button type="button" id="F9" class="assento">F9</button>
+                    <button type="button" id="F10" class="assento">F10</button>
+                    <button type="button" id="F11" class="assento">F11</button>
+                    <button type="button" id="F12" class="assento ocupado" disabled>F12</button>
+                    <button type="button" id="F13" class="assento">F13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">G</span>
+                    <button type="button" id="G1" class="assento">G1</button>
+                    <button type="button" id="G2" class="assento ocupado" disabled>G2</button>
+                    <button type="button" id="G3" class="assento ocupado" disabled>G3</button>
+                    <button type="button" id="G4" class="assento">G4</button>
+                    <button type="button" id="G5" class="assento">G5</button>
+                    <button type="button" id="G6" class="assento">G6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="G7" class="assento">G7</button>
+                    <button type="button" id="G8" class="assento">G8</button>
+                    <button type="button" id="G9" class="assento">G9</button>
+                    <button type="button" id="G10" class="assento">G10</button>
+                    <button type="button" id="G11" class="assento">G11</button>
+                    <button type="button" id="G12" class="assento">G12</button>
+                    <button type="button" id="G13" class="assento">G13</button>
+                </div>
+    
+                <div class="fileira">
+                    <span class="letra-fileira">H</span>
+                    <button type="button" id="H1" class="assento">H1</button>
+                    <button type="button" id="H2" class="assento">H2</button>
+                    <button type="button" id="H3" class="assento">H3</button>
+                    <button type="button" id="H4" class="assento">H4</button>
+                    <button type="button" id="H5" class="assento">H5</button>
+                    <button type="button" id="H6" class="assento">H6</button>
+                    <span class="corredor" aria-hidden="true"></span>
+                    <button type="button" id="H7" class="assento">H7</button>
+                    <button type="button" id="H8" class="assento">H8</button>
+                    <button type="button" id="H9" class="assento">H9</button>
+                    <button type="button" id="H10" class="assento ocupado" disabled>H10</button>
+                    <button type="button" id="H11" class="assento ocupado" disabled>H11</button>
+                    <button type="button" id="H12" class="assento">H12</button>
+                    <button type="button" id="H13" class="assento">H13</button>
+                </div>
+    
+            </section>
+        </main>
     </body>
 </html>
