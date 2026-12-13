@@ -1,9 +1,10 @@
 <!DOCTYPE html>
+
 <html>
     <head>
         <title>Cine IFCE</title>
         <link rel="stylesheet" href="style.css">
-        <script src="script.js"></script>
+        <script src="script.js" defer></script>
     </head>
     <body>
         <header>
@@ -28,149 +29,219 @@
     
                 <div class="fileira">
                     <span class="letra-fileira">A</span>
-                    <button type="button" id="A1" class="assento">A1</button>
-                    <button type="button" id="A2" class="assento">A2</button>
+                    <button type="button" id="A1" class="assento" onclick="selecionarAssento('A1')">A1</button>
+                    <button type="button" id="A2" class="assento" onclick="selecionarAssento('A2')">A2</button>
                     <button type="button" id="A3" class="assento ocupado" disabled>A3</button>
                     <button type="button" id="A4" class="assento ocupado" disabled>A4</button>
-                    <button type="button" id="A5" class="assento">A5</button>
-                    <button type="button" id="A6" class="assento">A6</button>
+                    <button type="button" id="A5" class="assento" onclick="selecionarAssento('A5')">A5</button>
+                    <button type="button" id="A6" class="assento" onclick="selecionarAssento('A6')">A6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="A7" class="assento">A7</button>
-                    <button type="button" id="A8" class="assento">A8</button>
-                    <button type="button" id="A9" class="assento">A9</button>
-                    <button type="button" id="A10" class="assento">A10</button>
-                    <button type="button" id="A11" class="assento">A11</button>
-                    <button type="button" id="A12" class="assento">A12</button>
-                    <button type="button" id="A13" class="assento">A13</button>
+                    <button type="button" id="A7" class="assento" onclick="selecionarAssento('A7')">A7</button>
+                    <button type="button" id="A8" class="assento" onclick="selecionarAssento('A8')">A8</button>
+                    <button type="button" id="A9" class="assento" onclick="selecionarAssento('A9')">A9</button>
+                    <button type="button" id="A10" class="assento" onclick="selecionarAssento('A10')">A10</button>
+                    <button type="button" id="A11" class="assento" onclick="selecionarAssento('A11')">A11</button>
+                    <button type="button" id="A12" class="assento" onclick="selecionarAssento('A12')">A12</button>
+                    <button type="button" id="A13" class="assento" onclick="selecionarAssento('A13')">A13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">B</span>
-                    <button type="button" id="B1" class="assento">B1</button>
-                    <button type="button" id="B2" class="assento">B2</button>
-                    <button type="button" id="B3" class="assento">B3</button>
-                    <button type="button" id="B4" class="assento">B4</button>
-                    <button type="button" id="B5" class="assento">B5</button>
-                    <button type="button" id="B6" class="assento">B6</button>
+                    <button type="button" id="B1" class="assento" onclick="selecionarAssento('B1')">B1</button>
+                    <button type="button" id="B2" class="assento" onclick="selecionarAssento('B2')">B2</button>
+                    <button type="button" id="B3" class="assento" onclick="selecionarAssento('B3')">B3</button>
+                    <button type="button" id="B4" class="assento" onclick="selecionarAssento('B4')">B4</button>
+                    <button type="button" id="B5" class="assento" onclick="selecionarAssento('B5')">B5</button>
+                    <button type="button" id="B6" class="assento" onclick="selecionarAssento('B6')">B6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="B7" class="assento">B7</button>
+                    <button type="button" id="B7" class="assento" onclick="selecionarAssento('B7')">B7</button>
                     <button type="button" id="B8" class="assento ocupado" disabled>B8</button>
-                    <button type="button" id="B9" class="assento">B9</button>
-                    <button type="button" id="B10" class="assento">B10</button>
-                    <button type="button" id="B11" class="assento">B11</button>
-                    <button type="button" id="B12" class="assento">B12</button>
-                    <button type="button" id="B13" class="assento">B13</button>
+                    <button type="button" id="B9" class="assento" onclick="selecionarAssento('B9')">B9</button>
+                    <button type="button" id="B10" class="assento" onclick="selecionarAssento('B10')">B10</button>
+                    <button type="button" id="B11" class="assento" onclick="selecionarAssento('B11')">B11</button>
+                    <button type="button" id="B12" class="assento" onclick="selecionarAssento('B12')">B12</button>
+                    <button type="button" id="B13" class="assento" onclick="selecionarAssento('B13')">B13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">C</span>
                     <button type="button" id="C1" class="assento ocupado" disabled>C1</button>
-                    <button type="button" id="C2" class="assento">C2</button>
-                    <button type="button" id="C3" class="assento">C3</button>
-                    <button type="button" id="C4" class="assento">C4</button>
-                    <button type="button" id="C5" class="assento">C5</button>
-                    <button type="button" id="C6" class="assento">C6</button>
+                    <button type="button" id="C2" class="assento" onclick="selecionarAssento('C2')">C2</button>
+                    <button type="button" id="C3" class="assento" onclick="selecionarAssento('C3')">C3</button>
+                    <button type="button" id="C4" class="assento" onclick="selecionarAssento('C4')">C4</button>
+                    <button type="button" id="C5" class="assento" onclick="selecionarAssento('C5')">C5</button>
+                    <button type="button" id="C6" class="assento" onclick="selecionarAssento('C6')">C6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="C7" class="assento">C7</button>
-                    <button type="button" id="C8" class="assento">C8</button>
-                    <button type="button" id="C9" class="assento">C9</button>
+                    <button type="button" id="C7" class="assento" onclick="selecionarAssento('C7')">C7</button>
+                    <button type="button" id="C8" class="assento" onclick="selecionarAssento('C8')">C8</button>
+                    <button type="button" id="C9" class="assento" onclick="selecionarAssento('C9')">C9</button>
                     <button type="button" id="C10" class="assento ocupado" disabled>C10</button>
-                    <button type="button" id="C11" class="assento">C11</button>
-                    <button type="button" id="C12" class="assento">C12</button>
-                    <button type="button" id="C13" class="assento">C13</button>
+                    <button type="button" id="C11" class="assento" onclick="selecionarAssento('C11')">C11</button>
+                    <button type="button" id="C12" class="assento" onclick="selecionarAssento('C12')">C12</button>
+                    <button type="button" id="C13" class="assento" onclick="selecionarAssento('C13')">C13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">D</span>
-                    <button type="button" id="D1" class="assento">D1</button>
-                    <button type="button" id="D2" class="assento">D2</button>
-                    <button type="button" id="D3" class="assento">D3</button>
-                    <button type="button" id="D4" class="assento">D4</button>
+                    <button type="button" id="D1" class="assento" onclick="selecionarAssento('D1')">D1</button>
+                    <button type="button" id="D2" class="assento" onclick="selecionarAssento('D2')">D2</button>
+                    <button type="button" id="D3" class="assento" onclick="selecionarAssento('D3')">D3</button>
+                    <button type="button" id="D4" class="assento" onclick="selecionarAssento('D4')">D4</button>
                     <button type="button" id="D5" class="assento ocupado" disabled>D5</button>
-                    <button type="button" id="D6" class="assento">D6</button>
+                    <button type="button" id="D6" class="assento" onclick="selecionarAssento('D6')">D6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="D7" class="assento">D7</button>
-                    <button type="button" id="D8" class="assento">D8</button>
-                    <button type="button" id="D9" class="assento">D9</button>
-                    <button type="button" id="D10" class="assento">D10</button>
-                    <button type="button" id="D11" class="assento">D11</button>
-                    <button type="button" id="D12" class="assento">D12</button>
-                    <button type="button" id="D13" class="assento">D13</button>
+                    <button type="button" id="D7" class="assento" onclick="selecionarAssento('D7')">D7</button>
+                    <button type="button" id="D8" class="assento" onclick="selecionarAssento('D8')">D8</button>
+                    <button type="button" id="D9" class="assento" onclick="selecionarAssento('D9')">D9</button>
+                    <button type="button" id="D10" class="assento" onclick="selecionarAssento('D10')">D10</button>
+                    <button type="button" id="D11" class="assento" onclick="selecionarAssento('D11')">D11</button>
+                    <button type="button" id="D12" class="assento" onclick="selecionarAssento('D12')">D12</button>
+                    <button type="button" id="D13" class="assento" onclick="selecionarAssento('D13')">D13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">E</span>
-                    <button type="button" id="E1" class="assento">E1</button>
-                    <button type="button" id="E2" class="assento">E2</button>
-                    <button type="button" id="E3" class="assento">E3</button>
-                    <button type="button" id="E4" class="assento">E4</button>
-                    <button type="button" id="E5" class="assento">E5</button>
-                    <button type="button" id="E6" class="assento">E6</button>
+                    <button type="button" id="E1" class="assento" onclick="selecionarAssento('E1')">E1</button>
+                    <button type="button" id="E2" class="assento" onclick="selecionarAssento('E2')">E2</button>
+                    <button type="button" id="E3" class="assento" onclick="selecionarAssento('E3')">E3</button>
+                    <button type="button" id="E4" class="assento" onclick="selecionarAssento('E4')">E4</button>
+                    <button type="button" id="E5" class="assento" onclick="selecionarAssento('E5')">E5</button>
+                    <button type="button" id="E6" class="assento" onclick="selecionarAssento('E6')">E6</button>
                     <span class="corredor" aria-hidden="true"></span>
                     <button type="button" id="E7" class="assento ocupado" disabled>E7</button>
                     <button type="button" id="E8" class="assento ocupado" disabled>E8</button>
-                    <button type="button" id="E9" class="assento">E9</button>
-                    <button type="button" id="E10" class="assento">E10</button>
-                    <button type="button" id="E11" class="assento">E11</button>
-                    <button type="button" id="E12" class="assento">E12</button>
-                    <button type="button" id="E13" class="assento">E13</button>
+                    <button type="button" id="E9" class="assento" onclick="selecionarAssento('E9')">E9</button>
+                    <button type="button" id="E10" class="assento" onclick="selecionarAssento('E10')">E10</button>
+                    <button type="button" id="E11" class="assento" onclick="selecionarAssento('E11')">E11</button>
+                    <button type="button" id="E12" class="assento" onclick="selecionarAssento('E12')">E12</button>
+                    <button type="button" id="E13" class="assento" onclick="selecionarAssento('E13')">E13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">F</span>
-                    <button type="button" id="F1" class="assento">F1</button>
-                    <button type="button" id="F2" class="assento">F2</button>
-                    <button type="button" id="F3" class="assento">F3</button>
-                    <button type="button" id="F4" class="assento">F4</button>
-                    <button type="button" id="F5" class="assento">F5</button>
-                    <button type="button" id="F6" class="assento">F6</button>
+                    <button type="button" id="F1" class="assento" onclick="selecionarAssento('F1')">F1</button>
+                    <button type="button" id="F2" class="assento" onclick="selecionarAssento('F2')">F2</button>
+                    <button type="button" id="F3" class="assento" onclick="selecionarAssento('F3')">F3</button>
+                    <button type="button" id="F4" class="assento" onclick="selecionarAssento('F4')">F4</button>
+                    <button type="button" id="F5" class="assento" onclick="selecionarAssento('F5')">F5</button>
+                    <button type="button" id="F6" class="assento" onclick="selecionarAssento('F6')">F6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="F7" class="assento">F7</button>
-                    <button type="button" id="F8" class="assento">F8</button>
-                    <button type="button" id="F9" class="assento">F9</button>
-                    <button type="button" id="F10" class="assento">F10</button>
-                    <button type="button" id="F11" class="assento">F11</button>
+                    <button type="button" id="F7" class="assento" onclick="selecionarAssento('F7')">F7</button>
+                    <button type="button" id="F8" class="assento" onclick="selecionarAssento('F8')">F8</button>
+                    <button type="button" id="F9" class="assento" onclick="selecionarAssento('F9')">F9</button>
+                    <button type="button" id="F10" class="assento" onclick="selecionarAssento('F10')">F10</button>
+                    <button type="button" id="F11" class="assento" onclick="selecionarAssento('F11')">F11</button>
                     <button type="button" id="F12" class="assento ocupado" disabled>F12</button>
-                    <button type="button" id="F13" class="assento">F13</button>
+                    <button type="button" id="F13" class="assento" onclick="selecionarAssento('F13')">F13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">G</span>
-                    <button type="button" id="G1" class="assento">G1</button>
+                    <button type="button" id="G1" class="assento" onclick="selecionarAssento('G1')">G1</button>
                     <button type="button" id="G2" class="assento ocupado" disabled>G2</button>
                     <button type="button" id="G3" class="assento ocupado" disabled>G3</button>
-                    <button type="button" id="G4" class="assento">G4</button>
-                    <button type="button" id="G5" class="assento">G5</button>
-                    <button type="button" id="G6" class="assento">G6</button>
+                    <button type="button" id="G4" class="assento" onclick="selecionarAssento('G4')">G4</button>
+                    <button type="button" id="G5" class="assento" onclick="selecionarAssento('G5')">G5</button>
+                    <button type="button" id="G6" class="assento" onclick="selecionarAssento('G6')">G6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="G7" class="assento">G7</button>
-                    <button type="button" id="G8" class="assento">G8</button>
-                    <button type="button" id="G9" class="assento">G9</button>
-                    <button type="button" id="G10" class="assento">G10</button>
-                    <button type="button" id="G11" class="assento">G11</button>
-                    <button type="button" id="G12" class="assento">G12</button>
-                    <button type="button" id="G13" class="assento">G13</button>
+                    <button type="button" id="G7" class="assento" onclick="selecionarAssento('G7')">G7</button>
+                    <button type="button" id="G8" class="assento" onclick="selecionarAssento('G8')">G8</button>
+                    <button type="button" id="G9" class="assento" onclick="selecionarAssento('G9')">G9</button>
+                    <button type="button" id="G10" class="assento" onclick="selecionarAssento('G10')">G10</button>
+                    <button type="button" id="G11" class="assento" onclick="selecionarAssento('G11')">G11</button>
+                    <button type="button" id="G12" class="assento" onclick="selecionarAssento('G12')">G12</button>
+                    <button type="button" id="G13" class="assento" onclick="selecionarAssento('G13')">G13</button>
                 </div>
     
                 <div class="fileira">
                     <span class="letra-fileira">H</span>
-                    <button type="button" id="H1" class="assento">H1</button>
-                    <button type="button" id="H2" class="assento">H2</button>
-                    <button type="button" id="H3" class="assento">H3</button>
-                    <button type="button" id="H4" class="assento">H4</button>
-                    <button type="button" id="H5" class="assento">H5</button>
-                    <button type="button" id="H6" class="assento">H6</button>
+                    <button type="button" id="H1" class="assento" onclick="selecionarAssento('H1')">H1</button>
+                    <button type="button" id="H2" class="assento" onclick="selecionarAssento('H2')">H2</button>
+                    <button type="button" id="H3" class="assento" onclick="selecionarAssento('H3')">H3</button>
+                    <button type="button" id="H4" class="assento" onclick="selecionarAssento('H4')">H4</button>
+                    <button type="button" id="H5" class="assento" onclick="selecionarAssento('H5')">H5</button>
+                    <button type="button" id="H6" class="assento" onclick="selecionarAssento('H6')">H6</button>
                     <span class="corredor" aria-hidden="true"></span>
-                    <button type="button" id="H7" class="assento">H7</button>
-                    <button type="button" id="H8" class="assento">H8</button>
-                    <button type="button" id="H9" class="assento">H9</button>
+                    <button type="button" id="H7" class="assento" onclick="selecionarAssento('H7')">H7</button>
+                    <button type="button" id="H8" class="assento" onclick="selecionarAssento('H8')">H8</button>
+                    <button type="button" id="H9" class="assento" onclick="selecionarAssento('H9')">H9</button>
                     <button type="button" id="H10" class="assento ocupado" disabled>H10</button>
                     <button type="button" id="H11" class="assento ocupado" disabled>H11</button>
-                    <button type="button" id="H12" class="assento">H12</button>
-                    <button type="button" id="H13" class="assento">H13</button>
+                    <button type="button" id="H12" class="assento" onclick="selecionarAssento('H12')">H12</button>
+                    <button type="button" id="H13" class="assento" onclick="selecionarAssento('H13')">H13</button>
                 </div>
     
             </section>
+
+            <section id="legenda">
+                <h2>Legenda</h2>
+                <p><span class="disponivel">Azul</span> — Disponível</p>
+                <p><span class="selecionado">Roxo</span> — Selecionado</p>
+                <p><span class="ocupado">Cinza</span> — Ocupado</p>
+            </section>
+
+            <section id="resumo">
+                <h2>Resumo da seleção</h2>
+                <p>Assentos selecionados: <span id="lugares">Nenhum</span></p>
+                <p>Quantidade: <span id="quantidade">0</span> de 5</p>
+                <h3>Ingressos</h3>
+                <p>Fileiras A a D: inteira R$ 25,00 | meia R$ 12,50.</p>
+                <p>Fileiras E a H: inteira R$ 30,00 | meia R$ 17,50.</p>
+                <div id="ingressos">Nenhum ingresso selecionado.</div>
+            </section>
+
+            <section id="alimentos">
+                <h2>Alimentos (opcional)</h2>
+                <p>Uma pipoca e um refrigerante por assento selecionado.</p>
+                <h3>Pipocas</h3>
+                <p id="limitePipocas">Pipocas: 0/0 - Selecione os assentos primeiro.</p>
+                <div class="produto">
+                    <p>Pipoca pequena — R$ 10,00</p>
+                    <button type="button" id="remPipocaPequena" onclick="retirarAlimento('pipocaPequena')" aria-label="Retirar pipoca pequena" disabled>-</button>
+                    <span id="pipocaPequena">0</span>
+                    <button type="button" id="addPipocaPequena" onclick="adicionarAlimento('pipocaPequena')" aria-label="Adicionar pipoca pequena" disabled>+</button>
+                </div>
+                <div class="produto">
+                    <p>Pipoca média — R$ 12,99</p>
+                    <button type="button" id="remPipocaMedia" onclick="retirarAlimento('pipocaMedia')" aria-label="Retirar pipoca média" disabled>-</button>
+                    <span id="pipocaMedia">0</span>
+                    <button type="button" id="addPipocaMedia" onclick="adicionarAlimento('pipocaMedia')" aria-label="Adicionar pipoca média" disabled>+</button>
+                </div>
+                <div class="produto">
+                    <p>Pipoca grande — R$ 15,00</p>
+                    <button type="button" id="remPipocaGrande" onclick="retirarAlimento('pipocaGrande')" aria-label="Retirar pipoca grande" disabled>-</button>
+                    <span id="pipocaGrande">0</span>
+                    <button type="button" id="addPipocaGrande" onclick="adicionarAlimento('pipocaGrande')" aria-label="Adicionar pipoca grande" disabled>+</button>
+                </div>
+                <h3>Refrigerantes</h3>
+                <p id="limiteRefrigerantes">Refrigerantes: 0/0 - Selecione os assentos primeiro.</p>
+                <div class="produto">
+                    <p>Refrigerante pitchula — R$ 6,00</p>
+                    <button type="button" id="remRefriPitchula" onclick="retirarAlimento('refriPitchula')" aria-label="Retirar refrigerante pitchula" disabled>-</button>
+                    <span id="refriPitchula">0</span>
+                    <button type="button" id="addRefriPitchula" onclick="adicionarAlimento('refriPitchula')" aria-label="Adicionar refrigerante pitchula" disabled>+</button>
+                </div>
+                <div class="produto">
+                    <p>Refrigerante latinha — R$ 8,00</p>
+                    <button type="button" id="remRefriLatinha" onclick="retirarAlimento('refriLatinha')" aria-label="Retirar refrigerante latinha" disabled>-</button>
+                    <span id="refriLatinha">0</span>
+                    <button type="button" id="addRefriLatinha" onclick="adicionarAlimento('refriLatinha')" aria-label="Adicionar refrigerante latinha" disabled>+</button>
+                </div>
+            </section>
+
+            <section id="valores">
+                <h2>Valor da reserva</h2>
+                <p>Ingressos: R$ <span id="totalIngressos">0,00</span></p>
+                <p>Alimentos: R$ <span id="totalAlimentos">0,00</span></p>
+                <p><strong>Valor total: R$ <span id="valorTotal">0,00</span></strong></p>
+                <button type="button" onclick="limparSelecao()">Limpar seleção</button>
+                <button type="button" onclick="confirmarReserva()">Confirmar reserva</button>
+                <p id="mensagem" role="status" aria-live="polite"></p>
+            </section>
         </main>
+        <footer>
+            <p>Cine IFCE — Desenvolvimento Web I | IFCE Campus Maranguape</p>
+            <p>Reserva simulada, sem pagamento real.</p>
+        </footer>
     </body>
 </html>
