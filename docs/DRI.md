@@ -93,6 +93,7 @@ Durante o planejamento inicial, foram estabelecidas as seguintes definições pa
 | 07/12/2026 | Criação do Wireframe inicial |
 | 08/12/2026 | Início do HTML e do CSS |
 | 12/12/2026 | Estrutura inicial do HTML e mapa de assentos |
+| 13/12/2026 | Finalização do HTML |
 
 ---
 
