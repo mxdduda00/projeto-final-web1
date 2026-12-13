@@ -126,6 +126,7 @@ Durante o planejamento inicial, foram estabelecidas as seguintes definições pa
 | 08/12/2026 | Início do HTML e do CSS. |
 | 12/12/2026 | Estrutura inicial do HTML e mapa de assentos. |
 | 12/12/2026 | Definição dos preços dos ingressos e inclusão das funcionalidades de lanchonete, limpeza e confirmação da reserva. |
+| 13/12/2026 | Finalização do HTML |
 
 ---
 
