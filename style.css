@@ -1,22 +1,517 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #14161f;
-    color: white;
+:root {
+    --fundo: #181a2c;
+    --painel: #22243b;
+    --painel-2: #2b2e4a;
+    --borda: #3a3e61;
+    --texto: #ecebf5;
+    --texto-suave: #a9abc6;
+    --destaque: #f2c261;
+    --aviso: #ffd48a;
+    --ok: #7fd8a6;
+
+    --livre: #8db3ff;
+    --livre-hover: #b3cbff;
+    --escolhido: #c4a6ff;
+    --ocupado: #565a74;
+
+    --assento: 38px;
+    --folga: 6px;
+    --letra: 24px;
+    --corredor: 44px;
 }
 
-h1 {
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+h3 {
+    font-size: 17px;
+    color: var(--destaque);
+}
+
+p {
+    margin: 6px 0;
+}
+
+header {
+    max-width: 1100px;
+    margin: 0 auto 20px;
+    padding: 56px 20px;
     text-align: center;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    background-color: var(--painel-2);
+   
+    background-image:
+        linear-gradient(rgba(24, 26, 44, 0.4), rgba(24, 26, 44, 0.85)),
+        url("img/banner.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 {
+    margin-bottom: 6px;
+    font-size: clamp(30px, 6vw, 48px);
+    color: var(--destaque);
+    letter-spacing: 0.02em;
+}
+
+header p {
+    margin: 0;
+    color: var(--texto);
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "sessao   sessao"
+        "mapa     mapa"
+        "legenda  legenda"
+        "resumo   alimentos"
+        "valores  valores";
+    align-items: start;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#sessao   { grid-area: sessao; }
+#mapa     { grid-area: mapa; }
+#legenda  { grid-area: legenda; }
+#resumo   { grid-area: resumo; }
+#alimentos { grid-area: alimentos; }
+#valores  { grid-area: valores; }
+
+section {
+    min-width: 0;
+    padding: 22px;
+    background-color: var(--painel);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+#sessao,
+#mapa,
+#legenda {
+    text-align: center;
+}
+
+#sessao p {
+    margin: 4px 0;
+    color: var(--texto-suave);
+}
+
+.poster {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 16px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+
+#mapa {
+    overflow-x: auto;
 }
 
 .tela {
+    width: 70%;
+    margin: 8px auto 28px;
+    padding: 14px 10px;
+    background-color: #e9ebff;
+    color: #1c1f3a;
+    font-weight: 600;
     text-align: center;
-    background-color: lightgrey;
-    color:black;
+    border-radius: 50% 50% 0 0 / 70% 70% 0 0;
+    box-shadow: 0 -4px 40px 6px rgba(190, 200, 255, 0.35);
+}
+
+.numeracao,
+.fileira {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--folga);
 }
 
 .fileira {
+    margin-bottom: var(--folga);
+}
+
+.numeracao {
+    margin-bottom: 10px;
+    padding-left: calc(var(--letra) + var(--folga));
+}
+
+.letra-fileira {
+    flex: 0 0 var(--letra);
+    text-align: center;
+    font-weight: 700;
+    color: var(--destaque);
+}
+
+.numeracao span {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: var(--assento);
+    text-align: center;
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.corredor,
+.numeracao .corredor {
+    flex: 0 0 var(--corredor);
+    max-width: none;
+}
+
+
+.assento {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: var(--assento);
+    aspect-ratio: 1 / 1;
+    padding: 0;
     display: flex;
-    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--livre) !important;
+    color: #14172b;
+    border: 1px solid #5f84d6;
+    border-radius: 6px 6px 3px 3px;
+    font-family: inherit;
+    font-size: clamp(8px, 2.4vw, 12px);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.assento:hover {
+    background-color: var(--livre-hover) !important;
+    transform: translateY(-2px);
+}
+
+.assento.selecionado {
+    background-color: var(--escolhido) !important;
+    border-color: #8f6bd8;
+}
+
+.assento.selecionado:hover {
+    background-color: #d6c2ff !important;
+}
+
+.assento.ocupado,
+.assento.ocupado:hover {
+    background-color: var(--ocupado) !important;
+    color: #9a9eb8;
+    border-color: #444862;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+#legenda {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 28px;
+}
+
+#legenda h2 {
+    flex: 0 0 100%;
+    margin-bottom: 0;
+}
+
+#legenda p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: var(--texto-suave);
+}
+
+#legenda span {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 12px;
+    color: #14172b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#legenda .disponivel  { background-color: var(--livre); }
+#legenda .selecionado { background-color: var(--escolhido); }
+#legenda .ocupado     { background-color: var(--ocupado); color: #e1e3f0; }
+
+
+button:not(.assento) {
+    padding: 10px 16px;
+    background-color: var(--painel-2);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:not(.assento):hover:not(:disabled) {
+    background-color: #383c61;
+    border-color: #5a5f92;
+}
+
+button:not(.assento):disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--destaque);
+    outline-offset: 2px;
+}
+
+
+#resumo h3 {
+    margin-top: 18px;
+}
+
+#lugares,
+#quantidade {
+    font-weight: 700;
+    color: var(--escolhido);
+}
+
+#ingressos {
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px dashed var(--borda);
+    border-radius: 8px;
+    color: var(--texto-suave);
+    text-align: center;
+}
+
+#ingressos p {
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--borda);
+}
+
+#ingressos p:last-child {
+    border-bottom: none;
+}
+
+#ingressos button {
+    margin-left: 8px;
+    padding: 6px 12px;
+}
+
+#alimentos h2 + p {
+    margin: 0 0 8px;
+    color: var(--texto-suave);
+}
+
+#alimentos h3 {
+    margin: 18px 0 8px;
+}
+
+#limitePipocas,
+#limiteRefrigerantes {
+    margin: 0 0 10px;
+    padding: 8px 12px;
+    background-color: var(--painel-2);
+    color: var(--aviso);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    background-color: var(--painel-2);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+}
+
+.produto p {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+}
+
+.produto span {
+    min-width: 28px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.produto button {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    font-size: 20px;
+    line-height: 1;
+}
+
+
+#valores {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+}
+
+#valores > h2,
+#valores > p {
+    flex: 0 0 100%;
+    margin: 0;
+}
+
+#valores strong {
+    font-size: 18px;
+}
+
+#valorTotal {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    color: var(--ok);
+}
+
+#valores button {
+    flex: 1 1 160px;
+    padding: 14px;
+    font-weight: 600;
+}
+
+#valores button[onclick="confirmarReserva()"] {
+    background-color: var(--destaque);
+    color: #2a2208;
+    border-color: var(--destaque);
+}
+
+#valores button[onclick="confirmarReserva()"]:hover {
+    background-color: #f7d58c;
+    border-color: #f7d58c;
+}
+
+#valores #mensagem {
+    min-height: 46px;
+    padding: 12px 14px;
+    background-color: var(--painel-2);
+    color: var(--aviso);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+#valores #mensagem:empty::before {
+    content: "Nenhuma mensagem no momento.";
+    color: var(--texto-suave);
+}
+
+
+footer {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    padding: 16px;
+    border-top: 1px solid var(--borda);
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 13px;
+}
+
+footer p {
+    margin: 2px 0;
+}
+
+@media (max-width: 760px) {
+    :root {
+        --folga: 3px;
+        --letra: 16px;
+        --corredor: 14px;
+    }
+
+    body {
+        padding: 8px;
+    }
+
+    header {
+        padding: 36px 14px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "sessao"
+            "mapa"
+            "legenda"
+            "resumo"
+            "alimentos"
+            "valores";
+        gap: 14px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    #mapa {
+        padding: 14px 8px;
+    }
+
+    .tela {
+        width: 80%;
+    }
+
+    .letra-fileira {
+        font-size: 11px;
+    }
+
+    .numeracao span {
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .assento {
+        transition: none;
+    }
+
+    .assento:hover {
+        transform: none;
+    }
 }
 
 .assento {
